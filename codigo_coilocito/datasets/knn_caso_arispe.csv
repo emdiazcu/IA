@@ -1,0 +1,2 @@
+caso_id,hora_conexion,scripts_borrado,puertos_vulnerados,intentos_login_fallidos,duracion_sesion_min,archivos_copiados_mb,uso_vpn,comandos_emacs,etiqueta_ataque
+ARISPE-01,1.85,2.1,2.0,4,31,920,1,3,

@@ -1,0 +1,11 @@
+origen,destino_influencia,tipo_enlace,minuto
+@info_rapida_01,@luna_mx,copia_texto,31
+@alertas_edu_02,@luna_mx,copia_texto,32
+@noticias_ya_03,@info_rapida_01,copia_texto,33
+@flash_campus_04,@alertas_edu_02,copia_texto,36
+@viral_edu_05,@noticias_ya_03,copia_texto,37
+@diego_campus,@luna_mx,cita_comenta,28
+@vale_ia,@diego_campus,cita_comenta,35
+@eco_comedor,@sofia_comedor,retweet,40
+@omar_verifica,@luna_mx,desmiente,45
+@rectoria_iti,@omar_verifica,refuerza_desmentido,52

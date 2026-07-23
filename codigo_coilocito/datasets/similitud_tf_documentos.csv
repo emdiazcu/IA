@@ -1,0 +1,8 @@
+documento,tipo,django,postgresql,linux,emacs,sift,surf,deep_learning,gpu,vpn,patente,ieee,coilocito,borrado_bd,ssh,full_stack,financiamiento,rivalidad,exalumno,horario_madrugada,docker
+perfil_valeriano,perfil,1,1,2,0,0,0,8,7,1,2,3,1,0,1,0,6,5,0,0,2
+perfil_elena,perfil,9,8,7,1,2,2,1,0,5,6,1,3,4,5,8,2,0,0,4,6
+perfil_hacker_interno,perfil,2,3,8,10,1,1,0,0,3,0,0,1,6,7,0,0,4,7,5,1
+pista_A_bitacora_red,pista,3,4,3,1,0,0,0,0,6,1,0,1,5,5,2,0,0,0,7,2
+pista_B_correo_interno,pista,0,0,1,0,3,3,7,6,0,2,4,2,0,0,0,8,6,0,0,1
+pista_C_fragmento_emacs,pista,0,1,5,9,0,0,0,0,1,0,0,0,2,4,0,0,2,3,2,0
+pista_D_commit_gitlab,pista,6,5,4,0,2,2,0,0,2,3,1,2,1,2,5,1,0,0,1,4

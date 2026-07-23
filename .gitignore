@@ -1,0 +1,6 @@
+ia/
+__pycache__/
+*.pyc
+.DS_Store
+*.dSYM/
+.env

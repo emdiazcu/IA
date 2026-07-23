@@ -1,0 +1,15 @@
+tweet_id,usuario,minuto,es_retweet,seguidores,cuenta_dias,likes,respuestas
+tw_origen_luna,@luna_mx,12,0,340,1200,1,2
+tw_comedor_sofia,@sofia_comedor,18,0,450,600,2,1
+tw_amplifica_diego,@diego_campus,28,0,890,800,12,6
+tw_bot_01,@info_rapida_01,31,0,12,3,40,15
+tw_bot_02,@alertas_edu_02,32,0,8,2,55,19
+tw_bot_03,@noticias_ya_03,33,0,15,4,38,14
+tw_amplifica_vale,@vale_ia,35,0,1200,950,6,4
+tw_bot_04,@flash_campus_04,36,0,6,1,60,20
+tw_bot_05,@viral_edu_05,37,0,11,2,48,16
+tw_comedor_eco,@eco_comedor,40,1,200,100,10,3
+tw_desmiente_omar,@omar_verifica,45,0,2100,2000,3,1
+tw_ruido_becas,@becas_info,50,0,300,400,2,2
+tw_desmiente_rectoria,@rectoria_iti,52,0,5000,3000,1,2
+tw_ruido_beca2,@avisos_becas,55,0,180,250,4,1

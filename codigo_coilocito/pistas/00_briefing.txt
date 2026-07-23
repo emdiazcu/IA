@@ -1,0 +1,17 @@
+BRIEFING CONFIDENCIAL — Instituto Tecnológico de Investigación (ITI)
+Caso: Desaparición Dr. Arispe / Robo algoritmo coilocitos
+Clasificación: INTERNO
+
+Hace 7 días el Dr. Arispe debía presentar en IEEE un paper sobre caracterización
+morfométrica de coilocitos con descriptores SIFT/SURF. El servidor del laboratorio
+fue saboteado. Falta el código fuente y el dataset anotado.
+
+Sospechosos abiertos:
+  1) Dr. Valeriano — Lab IA / Deep Learning
+  2) Elena «La Full-Stack» — contratista Django/PostgreSQL
+  3) Hacker interno anónimo — rastros Emacs / exalumno?
+
+Usted es el/la Ing.XXXX, colega del laboratorio de visión.
+La seguridad lo/la marcó como sospechoso/a principal porque tenía acceso root
+y firmó el último commit antes del apagón. Debe limpiar su nombre demostrando
+quién robó el algoritmo — con datos, no con opiniones.

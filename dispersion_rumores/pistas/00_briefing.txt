@@ -1,0 +1,16 @@
+BRIEFING — Unidad de Verificación del Campus
+Incidente: en ~60 minutos explotó #ExamenFiltrado
+(«el examen de IA ya está filtrado en un PDF por WhatsApp»).
+
+NO te diremos qué algoritmo usar para cada pregunta: eso lo decides tú.
+Tienes varios CSV en datasets/ y textos de apoyo. Debes:
+
+  A) Formular el problema de DISPERSIÓN del rumor (no solo «quién tuiteó»).
+  B) Separar: origen ≠ amplificador ≠ bot-copia ≠ desmentido ≠ ruido.
+  C) Justificar cada conclusión con un análisis (tabla, métrica, regla o β).
+
+Preguntas mínimas que la coordinación espera en el informe:
+  1. ¿Quién originó el hilo del examen?
+  2. ¿Cómo se dispersó (cascada / copias)?
+  3. ¿Qué cuentas parecen automatizadas?
+  4. ¿Qué intervención reduciría más el alcance (bots vs desmentidos)?
